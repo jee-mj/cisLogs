@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Candidate API 26–30: require client-side encryption where transport supports this flag.
+     Device-transfer without the required flag is conservatively excluded; test OEM behavior. -->
+<!-- Device-only vault and pending recovery envelope live in noBackupFilesDir. -->
+<full-backup-content>
+    <include domain="file" path="protected-archive-v2/portable.wrap" requireFlags="clientSideEncryption" />
+    <include domain="file" path="protected-archive-v2/records" requireFlags="clientSideEncryption" />
+    <include domain="file" path="protected-archive-v2/catalog" requireFlags="clientSideEncryption" />
+    <include domain="sharedpref" path="safe_report_options.xml" requireFlags="clientSideEncryption" />
+</full-backup-content>

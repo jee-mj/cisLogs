@@ -1,0 +1,93 @@
+[
+  {
+    "name": "tink-android-1.24.0.jar",
+    "group": "com.google.crypto.tink",
+    "artifact": "tink-android",
+    "version": "1.24.0",
+    "url": "https://repo.maven.apache.org/maven2/com/google/crypto/tink/tink-android/1.24.0/tink-android-1.24.0.jar",
+    "sha256": "86ff5d879d4ac5e827ae3974c90fce1a25e7c2698538af833ed824efbfe4c06e",
+    "license": "Apache-2.0",
+    "embeddedNotice": false
+  },
+  {
+    "name": "commons-compress-1.28.0.jar",
+    "group": "org.apache.commons",
+    "artifact": "commons-compress",
+    "version": "1.28.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+    "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca",
+    "license": "Apache-2.0",
+    "embeddedNotice": true
+  },
+  {
+    "name": "commons-io-2.20.0.jar",
+    "group": "commons-io",
+    "artifact": "commons-io",
+    "version": "2.20.0",
+    "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+    "sha256": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72",
+    "license": "Apache-2.0",
+    "embeddedNotice": true
+  },
+  {
+    "name": "commons-lang3-3.18.0.jar",
+    "group": "org.apache.commons",
+    "artifact": "commons-lang3",
+    "version": "3.18.0",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar",
+    "sha256": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720",
+    "license": "Apache-2.0",
+    "embeddedNotice": true
+  },
+  {
+    "name": "commons-codec-1.19.0.jar",
+    "group": "commons-codec",
+    "artifact": "commons-codec",
+    "version": "1.19.0",
+    "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+    "sha256": "5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f",
+    "license": "Apache-2.0",
+    "embeddedNotice": true
+  },
+  {
+    "name": "annotation-jvm-1.8.2.jar",
+    "group": "androidx.annotation",
+    "artifact": "annotation-jvm",
+    "version": "1.8.2",
+    "url": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.8.2/annotation-jvm-1.8.2.jar",
+    "sha256": "9aab326d9492800991854360ac248f493ce7f7c3183519309b78ace9e240f6f6",
+    "license": "Apache-2.0",
+    "embeddedNotice": false
+  },
+  {
+    "name": "jsr305-3.0.2.jar",
+    "group": "com.google.code.findbugs",
+    "artifact": "jsr305",
+    "version": "3.0.2",
+    "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+    "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+    "license": "Apache-2.0 AND CC-BY-2.5",
+    "embeddedNotice": false,
+    "runtime": false
+  },
+  {
+    "name": "gson-2.13.2.jar",
+    "group": "com.google.code.gson",
+    "artifact": "gson",
+    "version": "2.13.2",
+    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar",
+    "sha256": "dd0ce1b55a3ed2080cb70f9c655850cda86c206862310009dcb5e5c95265a5e0",
+    "license": "Apache-2.0",
+    "embeddedNotice": false
+  },
+  {
+    "name": "error_prone_annotations-2.41.0.jar",
+    "group": "com.google.errorprone",
+    "artifact": "error_prone_annotations",
+    "version": "2.41.0",
+    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar",
+    "sha256": "a56e782b5b50811ac204073a355a21d915a2107fce13ec711331ad036f660fcc",
+    "license": "Apache-2.0",
+    "embeddedNotice": false
+  }
+]

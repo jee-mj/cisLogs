@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only after recovery-file verification is the encrypted vault moved into these included paths. -->
+<data-extraction-rules>
+    <cloud-backup disableIfNoEncryptionCapabilities="true">
+        <include domain="file" path="protected-archive-v2/portable.wrap"/>
+        <include domain="file" path="protected-archive-v2/records"/>
+        <include domain="file" path="protected-archive-v2/catalog"/>
+        <include domain="sharedpref" path="safe_report_options.xml"/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="protected-archive-v2/portable.wrap"/>
+        <include domain="file" path="protected-archive-v2/records"/>
+        <include domain="file" path="protected-archive-v2/catalog"/>
+        <include domain="sharedpref" path="safe_report_options.xml"/>
+    </device-transfer>
+</data-extraction-rules>

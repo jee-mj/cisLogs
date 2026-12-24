@@ -1,0 +1,46 @@
+name: Build cisLogs
+on:
+  push:
+    branches: [latest_build]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@c5195efecf7bdfc987ee8bae7a71cb8b11521c00
+        with:
+          distribution: temurin
+          java-version: '21.0.7+6'
+      - name: Prepare pinned Kotlin compiler
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location https://github.com/JetBrains/kotlin/releases/download/v2.0.21/kotlin-compiler-2.0.21.zip -o "$RUNNER_TEMP/kotlin.zip"
+          echo "0352c0a45bd22f80f6b26e485cd04da8047baa5de54865281fb9f89a4a7bcf2a  $RUNNER_TEMP/kotlin.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/kotlin.zip" -d "$RUNNER_TEMP/kotlin"
+          echo "KOTLIN_HOME=$RUNNER_TEMP/kotlin/kotlinc" >> "$GITHUB_ENV"
+      - name: Use existing authorised Android SDK
+        run: |
+          set -euo pipefail
+          tools="$ANDROID_HOME/build-tools/35.0.0"
+          jar="$ANDROID_HOME/platforms/android-35/android.jar"
+          if ! test -x "$tools/aapt2" || ! test -f "$jar"; then
+            echo "Android SDK 35 and build tools 35.0.0 must already be installed and authorised." >&2
+            exit 1
+          fi
+          export ANDROID_BUILD_TOOLS="$tools" ANDROID_JAR="$jar"
+          bash build.sh
+          cd build/protected
+          sha256sum CIS-Logs-protected-candidate-unsigned.apk > SHA256SUMS
+          printf '%s\n' "$GITHUB_SHA" > SOURCE_COMMIT
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: cisLogs-build-verification
+          path: |
+            build/protected/SHA256SUMS
+            build/protected/SOURCE_COMMIT
